@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.0/mediatv-4k-player-v1.2.0.apk",
-  "notas": "TV en Vivo compacto con logos y contadores, vitrina Recién agregado en Home, ficha completa de series, idioma ES/EN, confirmaciones y tooltips en el reproductor, y cierre completo."
+  "versionCode": 5,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.1/mediatv-4k-player-v1.2.1.apk",
+  "notas": "Pistas de audio corregidas con opción Automática y nombres limpios, carrusel automático en Recién agregado y foco fijo de la tarjeta principal en Home."
 }
