@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.0.0/mediatv-4k-player-v1.0.0.apk",
-  "notas": "Versión inicial oficial de MediaTV 4K Player."
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.1.0/mediatv-4k-player-v1.1.0.apk",
+  "notas": "Buscador, cuadrícula de 5 columnas, ordenamiento, control parental, seguir viendo y mejoras de audio."
 }
