@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.4",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.4/mediatv-4k-player-v1.2.4.apk",
-  "notas": "Control por voz mejorado: acceso directo al motor de Google TV, búsqueda por sección (Series, Películas y TV), comando Seguir viendo con reanudación directa y sintonización explícita de canales."
+  "versionCode": 9,
+  "versionName": "1.2.5",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.5/mediatv-4k-player-v1.2.5.apk",
+  "notas": "Indicador visual de Continuar viendo (borde cian, insignia y barra de avance) en series y películas activas, prioridad en resultados de búsqueda y botón Continuar enfocado al abrir una serie."
 }
