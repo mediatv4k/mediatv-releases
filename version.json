@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.2",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.2/mediatv-4k-player-v1.2.2.apk",
-  "notas": "Favoritos en películas y series con pulsación larga en OK, categoría Todas con contadores de catálogo, reproducción automática del último canal en TV en Vivo y categorías más compactas."
+  "versionCode": 7,
+  "versionName": "1.2.3",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.3/mediatv-4k-player-v1.2.3.apk",
+  "notas": "Estabilidad mejorada en TV en Vivo sin retrocesos de búfer, búsqueda y comandos de voz nativos ES/EN, y botón OK en películas y series despliega los controles sin pausar."
 }
