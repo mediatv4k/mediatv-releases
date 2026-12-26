@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.5",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.5/mediatv-4k-player-v1.2.5.apk",
-  "notas": "Indicador visual de Continuar viendo (borde cian, insignia y barra de avance) en series y películas activas, prioridad en resultados de búsqueda y botón Continuar enfocado al abrir una serie."
+  "versionCode": 10,
+  "versionName": "1.2.6",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.6/mediatv-4k-player-v1.2.6.apk",
+  "notas": "Reconocimiento de voz integrado con barra en pantalla, silenciado automático del video al hablar y cierre automático para mostrar resultados sin pulsar Atrás."
 }
