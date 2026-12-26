@@ -1,6 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.7",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.7/mediatv-4k-player-v1.2.7.apk",
-  "notas": "Efecto cintillo (marquee) en títulos largos de Películas y Series al enfocar la tarjeta con el control remoto."
+  "versionCode": 13,
+  "versionName": "1.2.9",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-4k-player/releases/download/v1.2.9/MediaTV-4K-Player-v1.2.9.apk",
+  "obligatoria": false,
+  "notas": "Fotos reales del reparto en películas y series vía TMDB, y atribución de TMDB en Ajustes."
 }
