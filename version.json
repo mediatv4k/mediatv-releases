@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.6",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.6/mediatv-4k-player-v1.2.6.apk",
-  "notas": "Reconocimiento de voz integrado con barra en pantalla, silenciado automático del video al hablar y cierre automático para mostrar resultados sin pulsar Atrás."
+  "versionCode": 11,
+  "versionName": "1.2.7",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.7/mediatv-4k-player-v1.2.7.apk",
+  "notas": "Efecto cintillo (marquee) en títulos largos de Películas y Series al enfocar la tarjeta con el control remoto."
 }
