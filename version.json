@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.1/mediatv-4k-player-v1.2.1.apk",
-  "notas": "Pistas de audio corregidas con opción Automática y nombres limpios, carrusel automático en Recién agregado y foco fijo de la tarjeta principal en Home."
+  "versionCode": 6,
+  "versionName": "1.2.2",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.2/mediatv-4k-player-v1.2.2.apk",
+  "notas": "Favoritos en películas y series con pulsación larga en OK, categoría Todas con contadores de catálogo, reproducción automática del último canal en TV en Vivo y categorías más compactas."
 }
