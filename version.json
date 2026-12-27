@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "1.2.9",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.9/mediatv-4k-player-v1.2.9.apk",
+  "versionCode": 14,
+  "versionName": "1.2.10",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.10/mediatv-4k-player-v1.2.10.apk",
   "obligatoria": false,
-  "notas": "Fotos reales del reparto en películas y series vía TMDB, y atribución de TMDB en Ajustes."
+  "notas": "Títulos en cintillo deslizante al enfocar canales en vivo en Inicio, TV en Vivo y Búsqueda por voz."
 }
