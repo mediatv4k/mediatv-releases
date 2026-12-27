@@ -1,7 +1,7 @@
 {
   "versionCode": 13,
   "versionName": "1.2.9",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-4k-player/releases/download/v1.2.9/MediaTV-4K-Player-v1.2.9.apk",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-4k-player/releases/download/v1.2.9/mediatv-4k-player-v1.2.9.apk",
   "obligatoria": false,
   "notas": "Fotos reales del reparto en películas y series vía TMDB, y atribución de TMDB en Ajustes."
 }
