@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.10",
-  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.2.10/mediatv-4k-player-v1.2.10.apk",
+  "versionCode": 15,
+  "versionName": "1.3.0",
+  "apkUrl": "https://github.com/mediatv4k/mediatv-releases/releases/download/v1.3.0/mediatv-4k-player-v1.3.0.apk",
   "obligatoria": false,
-  "notas": "Títulos en cintillo deslizante al enfocar canales en vivo en Inicio, TV en Vivo y Búsqueda por voz."
+  "notas": "Arranque instantáneo, guía rápida de canales sobre el video, reloj en menús y mejoras de control remoto."
 }
